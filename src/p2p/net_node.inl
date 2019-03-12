@@ -437,30 +437,33 @@ namespace nodetool
     std::set<std::string> full_addrs;
     if (nettype == cryptonote::TESTNET)
     {
-      full_addrs.insert("212.83.175.67:28080");
-      full_addrs.insert("5.9.100.248:28080");
-      full_addrs.insert("163.172.182.165:28080");
-      full_addrs.insert("195.154.123.123:28080");
-      full_addrs.insert("212.83.172.165:28080");
+      //full_addrs.insert("212.83.175.67:28080");
+      //full_addrs.insert("5.9.100.248:28080");
+      //full_addrs.insert("163.172.182.165:28080");
+      //full_addrs.insert("195.154.123.123:28080");
+      //full_addrs.insert("212.83.172.165:28080");
+      full_addrs.insert("86.100.115.120:28280");
     }
     else if (nettype == cryptonote::STAGENET)
     {
-      full_addrs.insert("162.210.173.150:38080");
-      full_addrs.insert("162.210.173.151:38080");
+      //full_addrs.insert("162.210.173.150:38080");
+      //full_addrs.insert("162.210.173.151:38080");
+      full_addrs.insert("86.100.115.120:38280");
     }
     else if (nettype == cryptonote::FAKECHAIN)
     {
     }
     else
     {
-      full_addrs.insert("107.152.130.98:18080");
-      full_addrs.insert("212.83.175.67:18080");
-      full_addrs.insert("5.9.100.248:18080");
-      full_addrs.insert("163.172.182.165:18080");
-      full_addrs.insert("161.67.132.39:18080");
-      full_addrs.insert("198.74.231.92:18080");
-      full_addrs.insert("195.154.123.123:18080");
-      full_addrs.insert("212.83.172.165:18080");
+      //full_addrs.insert("107.152.130.98:18080");
+      //full_addrs.insert("212.83.175.67:18080");
+      //full_addrs.insert("5.9.100.248:18080");
+      //full_addrs.insert("163.172.182.165:18080");
+      //full_addrs.insert("161.67.132.39:18080");
+      //full_addrs.insert("198.74.231.92:18080");
+      //full_addrs.insert("195.154.123.123:18080");
+      //full_addrs.insert("212.83.172.165:18080");
+      full_addrs.insert("86.100.115.120:18280");
     }
     return full_addrs;
   }
@@ -2286,7 +2289,7 @@ namespace nodetool
     if (address.get_zone() != epee::net_utils::zone::public_)
       return false; // Unable to determine how many connections from host
 
-    const size_t max_connections = 1;
+    const size_t max_connections = 2;
     size_t count = 0;
 
     m_network_zones.at(epee::net_utils::zone::public_).m_net_server.get_config_object().foreach_connection([&](const p2p_connection_context& cntxt)
