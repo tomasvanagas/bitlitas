@@ -108,6 +108,7 @@ static const struct {
   //{ 6, 1400000, 0, 1503046577 },
 
   // version 7 starts from block 1546000, which is on or around the 6th of April, 2018. Fork time finalised on 2018-03-17.
+  //{ 7, 1546000, 0, 1521303150 },
   { 7, 26, 0, 1528805715 },
 
   // version 8 starts from block 1685555, which is on or around the 18th of October, 2018. Fork time finalised on 2018-09-02.
@@ -149,6 +150,7 @@ static const struct {
   //{ 9, 1057778, 0, 1533297600 },
   //{ 10, 1154318, 0, 1550153694 },
   //{ 11, 1155038, 0, 1550225678 },
+  { 11, 1000, 0, 1547295315 },
 };
 static const uint64_t testnet_hard_fork_version_1_till = 25;
 
@@ -173,6 +175,7 @@ static const struct {
   //{ 9, 177176, 0, 1537821771 },
   //{ 10, 269000, 0, 1550153694 },
   //{ 11, 269720, 0, 1550225678 },
+  { 11, 1000, 0, 1547295315 },
 };
 
 //------------------------------------------------------------------
