@@ -94,5 +94,5 @@ target_link_libraries(daemon
     ${Blocks})
 set_property(TARGET daemon
   PROPERTY
-    OUTPUT_NAME "bitlitas2d")
+    OUTPUT_NAME "bitlitasd")
 install(TARGETS daemon DESTINATION bin)
