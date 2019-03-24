@@ -102,14 +102,13 @@ static const struct {
   //{ 4, 1220516, 0, 1483574400 },
   
   // version 5 starts from block 1288616, which is on or around the 15th of April, 2017. Fork time finalised on 2017-03-14.
-  //{ 5, 1288616, 0, 1489520158 },  
+  //{ 5, 1288616, 0, 1489520158 },
 
   // version 6 starts from block 1400000, which is on or around the 16th of September, 2017. Fork time finalised on 2017-08-18.
   //{ 6, 1400000, 0, 1503046577 },
 
   // version 7 starts from block 1546000, which is on or around the 6th of April, 2018. Fork time finalised on 2018-03-17.
   //{ 7, 1546000, 0, 1521303150 },
-  { 7, 26, 0, 1528805715 },
 
   // version 8 starts from block 1685555, which is on or around the 18th of October, 2018. Fork time finalised on 2018-09-02.
   //{ 8, 1685555, 0, 1535889547 },
@@ -122,9 +121,9 @@ static const struct {
 
   // version 11 starts from block 1788720, which is on or around the 10th of March, 2019. Fork time finalised on 2019-02-15.
   //{ 11, 1788720, 0, 1550225678 },
-  { 11, 1000, 0, 1547295315 },
+  { 11, 353054, 0, 1552305600 },
 };
-static const uint64_t mainnet_hard_fork_version_1_till = 25;
+static const uint64_t mainnet_hard_fork_version_1_till = 353053;
 
 static const struct {
   uint8_t version;
@@ -133,7 +132,7 @@ static const struct {
   time_t time;
 } testnet_hard_forks[] = {
   // version 1 from the start of the blockchain
-  { 1, 1, 0, 1341378000 },
+  //{ 1, 1, 0, 1341378000 },
 
   // version 2 starts from block 624634, which is on or around the 23rd of November, 2015. Fork time finalised on 2015-11-20. No fork voting occurs for the v2 fork.
   //{ 2, 624634, 0, 1445355000 },
@@ -145,14 +144,13 @@ static const struct {
 
   //{ 6, 971400, 0, 1501709789 },
   //{ 7, 1057027, 0, 1512211236 },
-  { 7, 26, 0, 1528805715 },
   //{ 8, 1057058, 0, 1533211200 },
   //{ 9, 1057778, 0, 1533297600 },
   //{ 10, 1154318, 0, 1550153694 },
   //{ 11, 1155038, 0, 1550225678 },
-  { 11, 1000, 0, 1547295315 },
+  { 11, 1, 0, 1552305600 },
 };
-static const uint64_t testnet_hard_fork_version_1_till = 25;
+static const uint64_t testnet_hard_fork_version_1_till = 0;
 
 static const struct {
   uint8_t version;
@@ -161,7 +159,7 @@ static const struct {
   time_t time;
 } stagenet_hard_forks[] = {
   // version 1 from the start of the blockchain
-  { 1, 1, 0, 1341378000 },
+  //{ 1, 1, 0, 1341378000 },
 
   // versions 2-7 in rapid succession from March 13th, 2018
   //{ 2, 32000, 0, 1521000000 },
@@ -170,12 +168,11 @@ static const struct {
   //{ 5, 35000, 0, 1521360000 },
   //{ 6, 36000, 0, 1521480000 },
   //{ 7, 37000, 0, 1521600000 },
-  { 7, 26, 0, 1528805715 },
   //{ 8, 176456, 0, 1537821770 },
   //{ 9, 177176, 0, 1537821771 },
   //{ 10, 269000, 0, 1550153694 },
   //{ 11, 269720, 0, 1550225678 },
-  { 11, 1000, 0, 1547295315 },
+  { 11, 1, 0, 1552305600 },
 };
 
 //------------------------------------------------------------------
