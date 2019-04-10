@@ -46,10 +46,10 @@ namespace tools
 
     // All four MoneroPulse domains have DNSSEC on and valid
     static const std::vector<std::string> dns_urls = {
-        "updates.bitlitaspulse.org",
-        "updates.bitlitaspulse.net",
-        "updates.bitlitaspulse.co",
-        "updates.bitlitaspulse.se"
+        "updates1.bitlitas.org",
+        "updates2.bitlitas.org",
+        "updates3.bitlitas.org",
+        "updates4.bitlitas.org"
     };
 
     if (!tools::dns_utils::load_txt_records_from_dns(records, dns_urls))

@@ -218,22 +218,22 @@ namespace cryptonote
     std::vector<std::string> records;
 
     // All four MoneroPulse domains have DNSSEC on and valid
-    static const std::vector<std::string> dns_urls = { "checkpoints.bitlitaspulse.se"
-						     , "checkpoints.bitlitaspulse.org"
-						     , "checkpoints.bitlitaspulse.net"
-						     , "checkpoints.bitlitaspulse.co"
+    static const std::vector<std::string> dns_urls = { "checkpoints1.bitlitas.org"
+						     , "checkpoints2.bitlitas.org"
+						     , "checkpoints3.bitlitas.org"
+						     , "checkpoints4.bitlitas.org"
     };
 
-    static const std::vector<std::string> testnet_dns_urls = { "testpoints.bitlitaspulse.se"
-							     , "testpoints.bitlitaspulse.org"
-							     , "testpoints.bitlitaspulse.net"
-							     , "testpoints.bitlitaspulse.co"
+    static const std::vector<std::string> testnet_dns_urls = { "testpoints1.bitlitas.org"
+							     , "testpoints2.bitlitas.org"
+							     , "testpoints3.bitlitas.org"
+							     , "testpoints4.bitlitas.org"
     };
 
-    static const std::vector<std::string> stagenet_dns_urls = { "stagenetpoints.bitlitaspulse.se"
-                   , "stagenetpoints.bitlitaspulse.org"
-                   , "stagenetpoints.bitlitaspulse.net"
-                   , "stagenetpoints.bitlitaspulse.co"
+    static const std::vector<std::string> stagenet_dns_urls = { "stagenetpoints1.bitlitas.org"
+                   , "stagenetpoints2.bitlitas.org"
+                   , "stagenetpoints3.bitlitas.org"
+                   , "stagenetpoints4.bitlitas.org"
     };
 
     if (!tools::dns_utils::load_txt_records_from_dns(records, nettype == TESTNET ? testnet_dns_urls : nettype == STAGENET ? stagenet_dns_urls : dns_urls))
