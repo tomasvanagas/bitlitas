@@ -209,3 +209,4 @@ EXPOSE 18281
 USER monero
 
 ENTRYPOINT ["bitlitasd", "--p2p-bind-ip=0.0.0.0", "--p2p-bind-port=18280", "--rpc-bind-ip=0.0.0.0", "--rpc-bind-port=18281", "--non-interactive", "--confirm-external-bind"]
+
