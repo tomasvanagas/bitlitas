@@ -45,7 +45,7 @@ const hardfork_t mainnet_hard_forks[] = {
   //{ 4, 1220516, 0, 1483574400 },
 
   // version 5 starts from block 1288616, which is on or around the 15th of April, 2017. Fork time finalised on 2017-03-14.
-  //{ 5, 1288616, 0, 1489520158 }, 
+  //{ 5, 1288616, 0, 1489520158 },
 
   // version 6 starts from block 1400000, which is on or around the 16th of September, 2017. Fork time finalised on 2017-08-18.
   //{ 6, 1400000, 0, 1503046577 },
@@ -105,6 +105,6 @@ const hardfork_t stagenet_hard_forks[] = {
   //{ 8, 176456, 0, 1537821770 },
   //{ 9, 177176, 0, 1537821771 },
   //{ 10, 269000, 0, 1550153694 },
-  { 11, 269720, 0, 1550225678 },
+  { 11, 1, 0, 1552305600 },
 };
 const size_t num_stagenet_hard_forks = sizeof(stagenet_hard_forks) / sizeof(stagenet_hard_forks[0]);
