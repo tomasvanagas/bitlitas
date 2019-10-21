@@ -63,6 +63,7 @@ const hardfork_t mainnet_hard_forks[] = {
   //{ 10, 1788000, 0, 1549792439 },
 
   // version 11 starts from block 1788720, which is on or around the 10th of March, 2019. Fork time finalised on 2019-02-15.
+  //{ 11, 1788720, 0, 1550225678 },
   { 11, 353054, 0, 1552305600 },
 };
 const size_t num_mainnet_hard_forks = sizeof(mainnet_hard_forks) / sizeof(mainnet_hard_forks[0]);
@@ -85,6 +86,7 @@ const hardfork_t testnet_hard_forks[] = {
   //{ 8, 1057058, 0, 1533211200 },
   //{ 9, 1057778, 0, 1533297600 },
   //{ 10, 1154318, 0, 1550153694 },
+  //{ 11, 1155038, 0, 1550225678 },
   { 11, 1, 0, 1552305600 },
   //{ 12, 1308737, 0, 1569582000 },
 };
@@ -105,6 +107,7 @@ const hardfork_t stagenet_hard_forks[] = {
   //{ 8, 176456, 0, 1537821770 },
   //{ 9, 177176, 0, 1537821771 },
   //{ 10, 269000, 0, 1550153694 },
+  //{ 11, 269720, 0, 1550225678 },
   { 11, 1, 0, 1552305600 },
 };
 const size_t num_stagenet_hard_forks = sizeof(stagenet_hard_forks) / sizeof(stagenet_hard_forks[0]);
