@@ -604,12 +604,14 @@ namespace nodetool
       //full_addrs.insert("163.172.182.165:28080");
       //full_addrs.insert("195.154.123.123:28080");
       //full_addrs.insert("212.83.172.165:28080");
+      //full_addrs.insert("192.110.160.146:28080");
       full_addrs.insert("86.100.115.120:28280");
     }
     else if (nettype == cryptonote::STAGENET)
     {
       //full_addrs.insert("162.210.173.150:38080");
       //full_addrs.insert("162.210.173.151:38080");
+      //full_addrs.insert("192.110.160.146:38080");
       full_addrs.insert("86.100.115.120:38280");
     }
     else if (nettype == cryptonote::FAKECHAIN)
@@ -625,6 +627,7 @@ namespace nodetool
       //full_addrs.insert("198.74.231.92:18080");
       //full_addrs.insert("195.154.123.123:18080");
       //full_addrs.insert("212.83.172.165:18080");
+      //full_addrs.insert("192.110.160.146:18080");
       full_addrs.insert("86.100.115.120:18280");
     }
     return full_addrs;
