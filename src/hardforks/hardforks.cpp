@@ -67,7 +67,7 @@ const hardfork_t mainnet_hard_forks[] = {
   { 11, 353054, 0, 1552305600 },
 
   // version 12 starts from block 1978433, which is on or around the 30th of November, 2019. Fork time finalised on 2019-10-18.
-  { 12, 1978433, 0, 1571419280 },
+  //{ 12, 1978433, 0, 1571419280 },
 };
 const size_t num_mainnet_hard_forks = sizeof(mainnet_hard_forks) / sizeof(mainnet_hard_forks[0]);
 const uint64_t mainnet_hard_fork_version_1_till = 353053;
