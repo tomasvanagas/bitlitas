@@ -64,10 +64,11 @@ const hardfork_t mainnet_hard_forks[] = {
 
   // version 11 starts from block 1788720, which is on or around the 10th of March, 2019. Fork time finalised on 2019-02-15.
   //{ 11, 1788720, 0, 1550225678 },
-  { 11, 353054, 0, 1552305600 },
+  //{ 11, 353054, 0, 1552305600 },
 
   // version 12 starts from block 1978433, which is on or around the 30th of November, 2019. Fork time finalised on 2019-10-18.
   //{ 12, 1978433, 0, 1571419280 },
+  { 12, 353054, 0, 1571419280 },
 };
 const size_t num_mainnet_hard_forks = sizeof(mainnet_hard_forks) / sizeof(mainnet_hard_forks[0]);
 const uint64_t mainnet_hard_fork_version_1_till = 353053;
@@ -90,8 +91,9 @@ const hardfork_t testnet_hard_forks[] = {
   //{ 9, 1057778, 0, 1533297600 },
   //{ 10, 1154318, 0, 1550153694 },
   //{ 11, 1155038, 0, 1550225678 },
-  { 11, 1, 0, 1552305600 },
+  //{ 11, 1, 0, 1552305600 },
   //{ 12, 1308737, 0, 1569582000 },
+  { 12, 1, 0, 1569582000 },
 };
 const size_t num_testnet_hard_forks = sizeof(testnet_hard_forks) / sizeof(testnet_hard_forks[0]);
 const uint64_t testnet_hard_fork_version_1_till = 0;
@@ -111,7 +113,8 @@ const hardfork_t stagenet_hard_forks[] = {
   //{ 9, 177176, 0, 1537821771 },
   //{ 10, 269000, 0, 1550153694 },
   //{ 11, 269720, 0, 1550225678 },
-  { 11, 1, 0, 1552305600 },
+  //{ 11, 1, 0, 1552305600 },
   //{ 12, 454721, 0, 1571419280 },
+  { 12, 1, 0, 1571419280 },
 };
 const size_t num_stagenet_hard_forks = sizeof(stagenet_hard_forks) / sizeof(stagenet_hard_forks[0]);
