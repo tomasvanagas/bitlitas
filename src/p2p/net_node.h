@@ -281,10 +281,10 @@ namespace nodetool
 
   private:
     const std::vector<std::string> m_seed_nodes_list =
-    { "seeds1.bitlitas.org"
-    , "seeds2.bitlitas.org"
-    , "seeds3.bitlitas.org"
-    , "seeds4.bitlitas.org"
+    { "seeds.bitlitas.org"
+    , "seeds.bitlitas.net"
+    , "seeds.bitlitas.lt"
+    , "seeds.bitlitas.eu"
     };
 
     bool islimitup=false;
