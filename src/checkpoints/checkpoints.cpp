@@ -174,7 +174,7 @@ namespace cryptonote
     }
     ADD_CHECKPOINT(1,     "32059a86c3f755b595b868bf07733cc0fa3a7b4318acd75501bb70eddf55fbe1");
     ADD_CHECKPOINT(353052,     "5d2fac3c6fce64225dfd794e979b4010517697fdd99bb42a7b5b8a3e1ffe94ed");
-    ADD_CHECKPOINT(353054,     "7c0ff906fb20076e54cc53643e1a653fb59136a9afb21c0e29f63ce9bd3417ff");
+    ADD_CHECKPOINT(353065,     "49ab8bd148cf2fdaad534ca0a40081058eee0766caa6c5198a9bc57b452087a9");
     return true;
   }
 
