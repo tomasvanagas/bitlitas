@@ -606,15 +606,15 @@ namespace nodetool
       //full_addrs.insert("212.83.175.67:28080");
       //full_addrs.insert("212.83.172.165:28080");
       //full_addrs.insert("192.110.160.146:28080");
-      full_addrs.insert("86.100.115.104:28280");
-      full_addrs.insert("86.100.115.120:28280");
+      full_addrs.insert("78.57.195.107:28280");
+      full_addrs.insert("78.57.195.107:29280");
     }
     else if (nettype == cryptonote::STAGENET)
     {
       //full_addrs.insert("162.210.173.150:38080");
       //full_addrs.insert("192.110.160.146:38080");
-      full_addrs.insert("86.100.115.104:38280");
-      full_addrs.insert("86.100.115.120:38280");
+      full_addrs.insert("78.57.195.107:38280");
+      full_addrs.insert("78.57.195.107:39280");
     }
     else if (nettype == cryptonote::FAKECHAIN)
     {
@@ -629,8 +629,8 @@ namespace nodetool
       //full_addrs.insert("209.250.243.248:18080");
       //full_addrs.insert("104.238.221.81:18080");
       //full_addrs.insert("66.85.74.134:18080");
-      full_addrs.insert("86.100.115.104:18280");
-      full_addrs.insert("86.100.115.120:18280");
+      full_addrs.insert("78.57.195.107:18280");
+      full_addrs.insert("78.57.195.107:19280");
     }
     return full_addrs;
   }
