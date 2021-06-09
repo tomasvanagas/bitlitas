@@ -296,6 +296,7 @@ namespace nodetool
     , "seeds.bitlitas.net"
     , "seeds.bitlitas.lt"
     , "seeds.bitlitas.eu"
+    , "beeb0aa968df.sn.mynetname.net"
     };
 
     bool islimitup=false;
