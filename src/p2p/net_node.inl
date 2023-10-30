@@ -728,7 +728,7 @@ namespace nodetool
     }
     else
     {
-      ull_addrs.insert("78.63.43.229:18280");
+      full_addrs.insert("78.63.43.229:18280");
       full_addrs.insert("78.63.43.229:19280");
       //full_addrs.insert("176.9.0.187:18080");
       //full_addrs.insert("88.198.163.90:18080");
