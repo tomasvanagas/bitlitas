@@ -85,7 +85,9 @@ const hardfork_t mainnet_hard_forks[] = {
   { 14, 447640, 0, 1598180818 },
 
   //{ 15, 2688888, 0, 1656629117 },
+  { 15, 506000, 0, 1659307517 },
   //{ 16, 2689608, 0, 1656629118 },
+  { 16, 506720, 0, 1659307518 },
 };
 const size_t num_mainnet_hard_forks = sizeof(mainnet_hard_forks) / sizeof(mainnet_hard_forks[0]);
 const uint64_t mainnet_hard_fork_version_1_till = 353053;
@@ -126,7 +128,9 @@ const hardfork_t testnet_hard_forks[] = {
   { 14, 14, 0, 1599069377 },
 
   //{ 15, 1982800, 0, 1652727000 },
+  { 15, 15, 0, 1659307517 },
   //{ 16, 1983520, 0, 1652813400 },
+  { 16, 16, 0, 1659307518 },
 };
 const size_t num_testnet_hard_forks = sizeof(testnet_hard_forks) / sizeof(testnet_hard_forks[0]);
 const uint64_t testnet_hard_fork_version_1_till = 1;
@@ -164,6 +168,8 @@ const hardfork_t stagenet_hard_forks[] = {
   { 14, 14, 0, 1598180818 },
 
   //{ 15, 1151000, 0, 1656629117 },
+  { 15, 15, 0, 1659307517 },
   //{ 16, 1151720, 0, 1656629118 },
+  { 16, 16, 0, 1659307518 },
 };
 const size_t num_stagenet_hard_forks = sizeof(stagenet_hard_forks) / sizeof(stagenet_hard_forks[0]);

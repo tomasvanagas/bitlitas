@@ -5551,7 +5551,7 @@ void Blockchain::cancel()
 }
 
 #if defined(PER_BLOCK_CHECKPOINT)
-static const char expected_block_hashes_hash[] = "39011735219eee2f916d401ef9527bef12e1222325ce25f88afb49463ff256c7";
+static const char expected_block_hashes_hash[] = "0b0e1c9460e40850d66830b3587a0b9155a5113a8c72048f36f380fa1367cecd";
 void Blockchain::load_compiled_in_block_hashes(const GetCheckpointsCallback& get_checkpoints)
 {
   if (get_checkpoints == nullptr || !m_fast_sync)
