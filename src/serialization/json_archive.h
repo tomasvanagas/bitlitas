@@ -89,8 +89,6 @@ struct json_archive_base
 
   bool varint_bug_backward_compatibility_enabled() const { return false; }
 
-  bool varint_bug_backward_compatibility_enabled() const { return false; }
-
 protected:
   void make_indent()
   {

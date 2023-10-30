@@ -304,7 +304,10 @@ namespace nodetool
     , "seeds.bitlitas.net"
     , "seeds.bitlitas.lt"
     , "seeds.bitlitas.eu"
-    , "beeb0aa968df.sn.mynetname.net"
+    //, "seeds.moneroseeds.se"
+    //, "seeds.moneroseeds.ae.org"
+    //, "seeds.moneroseeds.ch"
+    //, "seeds.moneroseeds.li"
     };
 
     bool islimitup=false;

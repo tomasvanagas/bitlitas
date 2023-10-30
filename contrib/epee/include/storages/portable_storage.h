@@ -33,8 +33,6 @@
 
 #include <boost/mpl/contains.hpp>
 
-#include <boost/mpl/contains.hpp>
-
 namespace epee
 {
   class byte_slice;
