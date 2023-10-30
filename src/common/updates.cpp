@@ -1,4 +1,4 @@
-// Copyright (c) 2017-2020, The Monero Project
+// Copyright (c) 2017-2022, The Monero Project
 // 
 // All rights reserved.
 // 
@@ -49,7 +49,14 @@ namespace tools
         "updates.bitlitas.org",
         "updates.bitlitas.net",
         "updates.bitlitas.lt",
-        "updates.bitlitas.eu"
+        "updates.bitlitas.eu",
+        //"updates.moneropulse.org",
+        //"updates.moneropulse.net",
+        //"updates.moneropulse.fr",
+        //"updates.moneropulse.de",
+        //"updates.moneropulse.no",
+        //"updates.moneropulse.ch",
+        //"updates.moneropulse.se"
     };
 
     if (!tools::dns_utils::load_txt_records_from_dns(records, dns_urls))
