@@ -44,12 +44,10 @@ namespace tools
 
     MDEBUG("Checking updates for " << buildtag << " " << software);
 
-    // All four MoneroPulse domains have DNSSEC on and valid
+    // Both domains need DNSSEC on and valid, and have to publish the same records
     static const std::vector<std::string> dns_urls = {
         "updates.bitlitas.org",
-        "updates.bitlitas.net",
         "updates.bitlitas.lt",
-        "updates.bitlitas.eu",
         //"updates.moneropulse.org",
         //"updates.moneropulse.net",
         //"updates.moneropulse.fr",

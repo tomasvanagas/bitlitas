@@ -71,6 +71,11 @@
 
 #define MIN_WANTED_SEED_NODES 12
 
+// The project's public node: its name (looked up by the operating system) and its
+// address. Used as the built-in peer in node_server::init and as the fallback seed.
+#define BITLITAS_PUBLIC_NODE_NAME "seeds.bitlitas.org"
+#define BITLITAS_PUBLIC_NODE_ADDRESS "158.129.172.231"
+
 static inline boost::asio::ip::address_v4 make_address_v4_from_v6(const boost::asio::ip::address_v6& a)
 {
   const auto &bytes = a.to_bytes();
@@ -705,8 +710,6 @@ namespace nodetool
     std::set<std::string> full_addrs;
     if (m_nettype == cryptonote::TESTNET)
     {
-      full_addrs.insert("78.63.43.229:28280");
-      full_addrs.insert("78.63.43.229:29280");
       //full_addrs.insert("176.9.0.187:28080");
       //full_addrs.insert("88.99.173.38:28080");
       //full_addrs.insert("51.79.173.165:28080");
@@ -715,8 +718,6 @@ namespace nodetool
     }
     else if (m_nettype == cryptonote::STAGENET)
     {
-      full_addrs.insert("78.63.43.229:38280");
-      full_addrs.insert("78.63.43.229:39280");
       //full_addrs.insert("176.9.0.187:38080");
       //full_addrs.insert("88.99.173.38:38080");
       //full_addrs.insert("51.79.173.165:38080");
@@ -728,8 +729,7 @@ namespace nodetool
     }
     else
     {
-      full_addrs.insert("78.63.43.229:18280");
-      full_addrs.insert("78.63.43.229:19280");
+      full_addrs.insert(BITLITAS_PUBLIC_NODE_ADDRESS ":18280");
       //full_addrs.insert("176.9.0.187:18080");
       //full_addrs.insert("88.198.163.90:18080");
       //full_addrs.insert("66.85.74.134:18080");
@@ -919,6 +919,44 @@ namespace nodetool
       public_zone.m_can_pingback = false;
       m_enable_dns_seed_nodes &= proxy_dns_leaks_allowed;
       m_enable_dns_blocklist &= proxy_dns_leaks_allowed;
+    }
+
+    // Built-in peer.
+    // A seed node is only asked for its peer list and is then disconnected, and at
+    // present a single node on the network accepts incoming connections. A node started
+    // without any peer option would therefore never get a lasting connection. So, unless
+    // the user names peers of their own, keep a connection to the project's public node,
+    // exactly as --add-priority-node would.
+    // The node this points at has to be started with a peer option of its own
+    // (--add-peer, --add-priority-node, --add-exclusive-node or --seed-node),
+    // otherwise it would keep trying to connect to itself.
+    if (m_nettype == cryptonote::MAINNET && !m_offline && m_command_line_peers.empty()
+        && m_exclusive_peers.empty() && m_priority_peers.empty()
+        && !command_line::has_arg(vm, arg_p2p_seed_node))
+    {
+      const uint16_t default_port = cryptonote::get_config(m_nettype).P2P_DEFAULT_PORT;
+
+      // By name first, so that the node can be moved without a new release. Not behind
+      // a proxy, unless DNS leaks are allowed.
+      std::vector<epee::net_utils::network_address> resolved;
+      if (proxy.empty() || proxy_dns_leaks_allowed)
+        append_net_address(resolved, BITLITAS_PUBLIC_NODE_NAME, default_port);
+      for (const epee::net_utils::network_address& na: resolved)
+      {
+        if (na.get_type_id() == epee::net_utils::ipv4_network_address::get_type_id())
+          m_priority_peers.push_back(na);
+      }
+
+      // The name did not resolve: use the address.
+      if (m_priority_peers.empty())
+      {
+        expect<epee::net_utils::network_address> adr = net::get_network_address(BITLITAS_PUBLIC_NODE_ADDRESS, default_port);
+        if (adr)
+          m_priority_peers.push_back(std::move(*adr));
+      }
+
+      for (const epee::net_utils::network_address& na: m_priority_peers)
+        MGINFO("Built-in peer: " << na.str());
     }
 
     if (m_nettype == cryptonote::TESTNET)

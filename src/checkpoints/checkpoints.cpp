@@ -206,6 +206,7 @@ namespace cryptonote
     ADD_CHECKPOINT2(400085,    "a3986694f9534efa26c55cee744432ab10164c02bcfa57e2cf98d92f6e23e802", "0x544DAD59BE3");
     ADD_CHECKPOINT2(445085,    "45dd1e75ad6e2d18cdba9f541747e2caf9b7b62e6b94a5f85c6eb5e37df809b6", "0x544E6A72361");
     ADD_CHECKPOINT2(504500,    "b9a5c25ba7282042b46bb89518debde1f64f10b532b5e68aa00b0dd17422966a", "0x545028f5259");
+    ADD_CHECKPOINT2(555000,    "d004e54c689d13d5ab3ccea2c0ebdd573fb7d5f94381247f3f8888872bf93b3d", "0x54544200bf2");
 
     //ADD_CHECKPOINT2(1,     "771fbcd656ec1464d3a02ead5e18644030007a0fc664c0a964d30922821a8148", "0x2");
     //ADD_CHECKPOINT2(10,    "c0e3b387e47042f72d8ccdca88071ff96bff1ac7cde09ae113dbb7ad3fe92381", "0x2a974");
@@ -301,23 +302,17 @@ namespace cryptonote
   {
     std::vector<std::string> records;
 
-    // All four MoneroPulse domains have DNSSEC on and valid
+    // Both domains need DNSSEC on and valid, and have to publish the same records
     static const std::vector<std::string> dns_urls = { "checkpoints.bitlitas.org"
-						     , "checkpoints.bitlitas.net"
 						     , "checkpoints.bitlitas.lt"
-						     , "checkpoints.bitlitas.eu"
     };
 
     static const std::vector<std::string> testnet_dns_urls = { "testpoints.bitlitas.org"
-							     , "testpoints.bitlitas.net"
 							     , "testpoints.bitlitas.lt"
-							     , "testpoints.bitlitas.eu"
     };
 
     static const std::vector<std::string> stagenet_dns_urls = { "stagenetpoints.bitlitas.org"
-                   , "stagenetpoints.bitlitas.net"
                    , "stagenetpoints.bitlitas.lt"
-                   , "stagenetpoints.bitlitas.eu"
     };
 
     if (!tools::dns_utils::load_txt_records_from_dns(records, nettype == TESTNET ? testnet_dns_urls : nettype == STAGENET ? stagenet_dns_urls : dns_urls))
